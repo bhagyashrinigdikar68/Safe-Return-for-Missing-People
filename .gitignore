@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.bak
+*.log
+target/
+*.jar
+uploads/
+temp_uploads/
+data/
